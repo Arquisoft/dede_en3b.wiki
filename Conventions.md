@@ -2,7 +2,7 @@
 
 ## GitHub
 ### Branch making
-We will follow this format to name the branches: \<developer_name\>\_\<type\>\_\<issue_number\>\_\<description\> 
+We will follow this format to name the branches: **\<developer_name\>\_\<type\>\_\<issue_number\>\_\<description\>**
 
 ## Code conventions
 
@@ -38,3 +38,8 @@ Where it follows the format (Reviewer) -> (Rewiewee)
 
 Of course, this is not in detriment of occasional reviews of other people in case they are needed, nor 
 for someone to review more branches if they deem it neccessary.
+
+## Documentation
+### Names of files
+We will name the files in the following format: **\<section \(points are -\)\>\_\<developer name\>\_\<description\>**
+For example: 06-2_Oscar_SequenceDiagram.
