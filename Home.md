@@ -15,4 +15,4 @@ Welcome to the dede_en3b wiki!
 It can be found [here](https://arquisoft.github.io/dede_en3b/).
 
 # Recomendations
-A series of things that the teachers recomended to us can be found [here](https://github.com/Arquisoft/dede_en3b/wiki/Recommendations-to-keep-in-mind)
+A series of things that the teachers recomended to us can be found [here](https://github.com/Arquisoft/dede_en3b/wiki/Recommendations-to-keep-in-mind).
