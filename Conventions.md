@@ -10,7 +10,7 @@ We will follow this format to name the branches: **\<developer_name\>\_\<type\>\
 **PascalCase** will be used.
 
 ### Variables, methods and functions:
-**snakeCase** will be used.
+**camelCase** will be used.
 
 ### Constants
 **SHOUTY_SNAKE_CASE** will be used.
