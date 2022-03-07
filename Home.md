@@ -11,6 +11,7 @@ Welcome to the dede_en3b wiki!
   - [23/02/2022](https://github.com/Arquisoft/dede_en3b/wiki/Meeting-23-02-2022)
   - [24/02/2022](https://github.com/Arquisoft/dede_en3b/wiki/Meeting-24-02-2022)
   - [03/03/2022](https://github.com/Arquisoft/dede_en3b/wiki/Meeting-03-03-2022)
+  - [07/03/2022](https://github.com/Arquisoft/dede_en3b/wiki/Meeting-07-03-2022)
 
 # Documentation
 It can be found [here](https://arquisoft.github.io/dede_en3b/).
