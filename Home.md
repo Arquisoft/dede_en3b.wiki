@@ -22,7 +22,7 @@ Welcome to the dede_en3b wiki!
   - [06/04/2022](https://github.com/Arquisoft/dede_en3b/wiki/Meeting-06-04-2022)
   - [07/04/2022](https://github.com/Arquisoft/dede_en3b/wiki/Meeting-07-04-2022)
   - [21/04/2022](https://github.com/Arquisoft/dede_en3b/wiki/Meeting-21-04-2022)
-
+  - [28/04/2022](https://github.com/Arquisoft/dede_en3b/wiki/Meeting-28-04-2022)
 
 # Documentation
 It can be found [here](https://arquisoft.github.io/dede_en3b/).
